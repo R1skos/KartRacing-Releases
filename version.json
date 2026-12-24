@@ -1,1 +1,7 @@
-{"version":"0.1.1","url":"https://github.com/R1skos/KartRacing-Releases/releases/download/v0.1.1/KartRacing-0.1.1.zip","sha256":"51688aa96de1a8f8c9d03ef3e9e27771a63ac50101c45f49bfa2aec2e3368cff","executable":"Kart Racing.exe","bytes":146588954}
+{
+  "version": "0.1.2",
+  "url": "https://github.com/R1skos/KartRacing-Releases/releases/download/v0.1.2/KartRacing-0.1.2.zip",
+  "sha256": "da09d91af1b9c3f7d45815c34de8755023ef6cec9b949944d7cbd080624ef294",
+  "executable": "Kart Racing.exe",
+  "bytes": 149872205
+}
